@@ -1,6 +1,6 @@
 ## CMD Commands to run-
-npm install --save @angular/material @angular/cdk @angular/animations
-npm install
+* npm install --save @angular/material @angular/cdk @angular/animations
+* npm install
 
 ## Server.js commands to run-
 * npm install express
