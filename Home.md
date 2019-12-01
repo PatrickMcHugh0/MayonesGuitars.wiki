@@ -3,8 +3,8 @@ npm install --save @angular/material @angular/cdk @angular/animations
 npm install
 
 ## Server.js commands to run-
-npm install express
-node Server.js
+* npm install express
+* node Server.js
 
 ## Extra features
 * Drop down menus to choose guitar model and image
